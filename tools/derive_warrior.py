@@ -55,19 +55,21 @@ TRAIN = {
 
 # What to leave at the trainer while saving for the riding skill at 40, per TRAIN step (file, index in TRAIN[file]).
 # Written for a Protection leveling build (sword and shield, Defensive Stance): buy what that build presses, rank 1
-# only of what is used for its effect. Basis: the tip in Subtle's Protection leveling guide (mobalytics.gg, read
-# 2026-11-13) and Classic's rank structure; Forever's trainer prices were not checked.
-ALWAYS = ('Always buy the new ranks of Revenge, Thunder Clap, Battle Shout, Charge and Heroic Strike. The addon buys '
-          'for you when you open the trainer and leaves these out until 40 (/fr train off to buy by hand)')
+# only of what is used for its effect. Basis: Icy Veins' Forever Protection leveling guide (Abide, updated
+# 2026-11-16, read 2026-12-03): its rotation and "always train the next rank" table; Forever's trainer prices were
+# not checked.
+ALWAYS = ('Always buy the new ranks of Revenge, Thunder Clap, Battle Shout, Demoralizing Shout, Rend, Sunder Armor, '
+          'Cleave, Charge and Heroic Strike. The addon buys for you when you open the trainer and, until 40, leaves out '
+          'what this note says to leave (/fr train off to buy by hand)')
 SAVE = {
-    (5, 0): 'Revenge, Demoralizing Shout, Shield Bash and Overpower are worth rank 1; leave the new ranks of Rend and Hamstring',
-    (6, 0): 'buy Shield Block; leave Mocking Blow and Disarm, and the new ranks of Rend, Hamstring and Sunder Armor (Sunder only matters if you tank dungeons)',
+    (5, 0): 'Shield Bash and Overpower are worth rank 1; leave the new ranks of Hamstring',
+    (6, 0): 'buy Shield Block and Disarm (for dangerous elites); leave Mocking Blow and the new ranks of Hamstring',
     (6, 1): 'buy Victory Rush and Cleave; leave Slam and Retaliation',
     (8, 0): 'Protection can leave both Execute and Intimidating Shout, so skip this trip',
     (11, 0): 'leave Execute and Intimidating Shout',
-    (12, 0): 'leave Intercept and Berserker Rage, and Berserker Stance too if the trainer charges for it (Protection stays in Defensive Stance)',
+    (12, 0): 'buy Intercept and Berserker Rage (Berserker Rage breaks Fear)',
     (12, 1): 'nothing else is needed at 32',
-    (15, 0): 'leave Whirlwind (it is for Berserker Stance) and keep leaving the new ranks of Rend, Hamstring, Shield Bash and Cleave',
+    (15, 0): 'leave Whirlwind (it is for Berserker Stance) and keep leaving the new ranks of Hamstring and Shield Bash',
     (16, 0): 'leave Pummel: Shield Bash is your interrupt',
 }
 

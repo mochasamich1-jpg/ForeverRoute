@@ -539,7 +539,7 @@ function GetTrainerServiceCost(i) return list[i][3] end
 function BuyTrainerService(i) local s = list[i]; got[#got + 1] = s[1] .. " " .. s[2]; money = money - s[3]; s[4] = "used" end
 local function fresh()
   list = { { "Revenge", "Rank 2", 500, "available" }, { "Slam", "Rank 1", 400, "available" },
-           { "Rend", "Rank 3", 300, "available" }, { "Shield Bash", "Rank 1", 200, "available" },
+           { "Hamstring", "Rank 3", 300, "available" }, { "Shield Bash", "Rank 1", 200, "available" },
            { "Thunder Clap", "Rank 3", 5000, "available" }, { "Cleave", "Rank 2", 100, "unavailable" } }
 end
 -- the skill list arrives only after the window is open
@@ -565,10 +565,10 @@ check("a refused purchase is not repeated", #got == 2)
 BuyTrainerService = oldBuy
 fresh(); money, level, shift = 1000, 20, false; open()
 check("buys what the build uses", has("Revenge Rank 2") and has("Shield Bash Rank 1"))
-check("leaves the skip list and higher ranks of rank-1 skills", not has("Slam Rank 1") and not has("Rend Rank 3"))
+check("leaves the skip list and higher ranks of rank-1 skills", not has("Slam Rank 1") and not has("Hamstring Rank 3"))
 check("does not buy what it cannot pay for or cannot learn", not has("Thunder Clap Rank 3") and not has("Cleave Rank 2") and money == 300)
 fresh(); money, level = 100000, 41; open()
-check("after the mount level it buys everything available", has("Slam Rank 1") and has("Rend Rank 3") and has("Thunder Clap Rank 3") and not has("Cleave Rank 2"))
+check("after the mount level it buys everything available", has("Slam Rank 1") and has("Hamstring Rank 3") and has("Thunder Clap Rank 3") and not has("Cleave Rank 2"))
 fresh(); money, level, shift = 100000, 20, true; open()
 check("Shift: nothing is bought", #got == 0)
 fresh(); shift = false; C.opts.train = false; open()

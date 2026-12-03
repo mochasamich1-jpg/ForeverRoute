@@ -81,13 +81,14 @@ PROFILES = {
                       'dungeons': 'dungeons-alliance',
                       # Auto train (Core.lua): until this level the addon leaves these skills at the trainer so the
                       # gold goes to the riding skill. 'skip': never bought; 'rank1': only the first rank. Written for
-                      # a Protection leveling build; the same lists are spelled out in the TRAIN steps
-                      # (tools/derive_warrior.py, SAVE).
+                      # a Protection leveling build (Icy Veins' Forever Protection leveling guide, read 2026-12-03:
+                      # always train new ranks of Battle Shout, Cleave, Demoralizing Shout, Rend, Revenge, Sunder
+                      # Armor, Thunder Clap; Disarm, Intercept and Berserker Rage are used); the same lists are
+                      # spelled out in the TRAIN steps (tools/derive_warrior.py, SAVE).
                       'train': {'until': 40,
-                                'skip': ['Slam', 'Mocking Blow', 'Disarm', 'Retaliation', 'Intimidating Shout', 'Execute',
-                                         'Intercept', 'Berserker Rage', 'Berserker Stance', 'Whirlwind', 'Pummel'],
-                                'rank1': ['Rend', 'Hamstring', 'Shield Bash', 'Overpower', 'Sunder Armor', 'Cleave',
-                                          'Demoralizing Shout']}},
+                                'skip': ['Slam', 'Mocking Blow', 'Retaliation', 'Intimidating Shout', 'Execute',
+                                         'Whirlwind', 'Pummel'],
+                                'rank1': ['Hamstring', 'Shield Bash', 'Overpower']}},
     # Any-class routes for the other Alliance races: their own start zone (segments 01-04; the Dwarf shares the
     # Gnome's 01-03), then the Gnome path from level 14 with the race's mount (tools/derive_anyclass.py).
     'dwarf': {'title': 'Dwarf (any class)', 'race': 'Dwarf', 'class': 'any class', 'race_bit': 4, 'class_bit': 0,
